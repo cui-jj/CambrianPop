@@ -1,0 +1,30 @@
+# 构建产物
+build/
+*.apk
+*.apk.idsig
+*.idsig
+
+# 签名密钥（切勿提交）
+*.keystore
+*.jks
+*.p12
+
+# 工具链与本地环境（体积大，自行准备）
+tools/
+local.properties
+.gradle/
+
+# 抓包与逆向过程中的临时数据
+*.log
+btsnoop*
+spp*.csv
+rfcomm*.csv
+fsp*.xml
+ui*.xml
+
+# IDE / 系统
+.idea/
+.vscode/
+*.iml
+Thumbs.db
+.DS_Store
